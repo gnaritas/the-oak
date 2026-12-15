@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-oak-demo.up.railway.app/sitemap.xml

@@ -1,0 +1,38 @@
+{
+ "slug": "the-oak",
+ "biz": "The Oak Cafe",
+ "detail_name": "The Oak",
+ "matched_name": "The Oak",
+ "matched_addr": "602 Oak St, Ludlow, KY 41016",
+ "fid": "0x8841b68d53e4661d:0x559e288d36b143af",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-14T23:05:10-0800",
+ "count": 3,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLedUTfPMlX5HwLGGpxm4tnwun_MXr4JeCIGcRgqmRGlCRF-ZCpvkEOGAMt7ghZmqu_K6SCOArf4Bbg7HUkStIx1aEKmXeNVXnyfmwvHopL8NPC-F2SC7UIryhlkEq3G9uHqKdpeouckS18=w900-h675-p-k-no",
+   "bytes": 122605,
+   "w": 900,
+   "h": 675,
+   "sha256": "df031693a1237f80"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnDuF0aSfmS-sJjhAPPd7p4CSqmTbnlmtfQDuCyxki9WwlF3pyZ-H1VwqeCXFZFsBdZcGHfkBXfG7dsNKRjGw1GhJGYF6jjvZzouhlPHuylLyti2YLjaFH2WHYLFecsQyxROC1n82fRxrg=w900-h675-p-k-no",
+   "bytes": 98660,
+   "w": 900,
+   "h": 675,
+   "sha256": "b2d0167b882e994b"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5qVTuSGhXH53uYDWR5M68utnBzqGLvgHeeUd3XZpwNUZlDes7uqU-aOJhgIiCk_LlpYv3J-qIiY9-qJxv8zIMeFOExuZPkgjrPXQFNNnX-NDKOojNM06KqJCQp9MLbp0b9gYwbNgXeeVY=w900-h675-p-k-no",
+   "bytes": 73505,
+   "w": 900,
+   "h": 675,
+   "sha256": "53d85456ae056fb8"
+  }
+ ],
+ "photos_available_on_listing": 3
+}
