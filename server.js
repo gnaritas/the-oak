@@ -81,7 +81,7 @@ http.createServer((req, res) => {
     }
     return readBody(req, (raw) => {
       const F = Object.fromEntries(new URLSearchParams(raw));
-      const name = (F.name || "").slice(0, 120), phone = (F.phone || "").slice(0, 60),
+      let name = (F.name || "").slice(0, 120), phone = (F.phone || "").slice(0, 60),
             email = (F.email || "").slice(0, 120), message = (F.message || "").slice(0, 4000);
       if (!name.trim() || !message.trim()) {
         res.writeHead(400, Object.assign({ "content-type": "text/plain" }, NOINDEX)); return res.end("name and message are required");
